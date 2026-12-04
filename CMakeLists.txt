@@ -4,7 +4,7 @@ project ("BitcoinMRE" C CXX)
 
 set(APP_NAME "BitcoinMRE")
 set(DEVELOPER_NAME "Bitcoin Comfy")
-set(RAM "3250") #Ram requirement (in kb)
+set(RAM "3000") #Ram requirement (in kb)
 set(IMSI "1234567890" CACHE STRING "Imsi of first SIM-card")
 set(API "File SIM_card Camera ProMng") #Api for app, 
 set(APPID "0") #App id, special values: -1 is personal (imsi), 0 is in developing
